@@ -1,0 +1,53 @@
+#playground .had-panel[hidden],#playground .dr-demo[hidden]{display:none!important}
+.had-tabs,.had-presets,.had-actions,.had-head,.had-legend,.had-title,.had-end{display:flex;align-items:center;gap:8px}
+.had-tabs{flex-wrap:wrap;margin-bottom:12px}
+.had-tabs button,.had-presets button,.had-play{border:1px solid #cfdaeb;background:white;color:#1a365f;border-radius:7px;font:inherit;font-size:.82rem;font-weight:550;min-height:34px;padding:6px 12px}
+.had-tabs button[aria-pressed=true],.had-play{background:#142b50;color:#fff;border-color:#142b50}
+.had-tabs button:hover,.had-presets button:hover,.had-play:hover{border-color:#2158bd}
+.had-panel{background:white;display:grid;grid-template-columns:1.08fr 1fr;border:1px solid var(--line,#dae1ed);border-radius:10px;overflow:hidden}
+.had-main,.had-side{padding:clamp(15px,2.3vw,32px);min-width:0;display:flex;flex-direction:column;justify-content:center}
+.had-main{background:#f8fbff;gap:12px}
+.had-side{border-left:1px solid var(--line,#dae1ed)}
+.had-head,.had-title,.had-end{justify-content:space-between;flex-wrap:wrap}
+.had-head,.had-end,.had-side details{font-size:.83rem;color:#4a6081}
+.had-head span:first-child{font-weight:600;color:#1a4eae}
+.had-main svg{display:block;width:100%;max-width:486px;margin:auto;overflow:visible;height:auto}
+.had-main text{font-weight:600;fill:#132e57}
+.had-main .had-label{font-size:46px}
+.had-main .had-angle{font-size:73px;font-weight:630}
+.had-main .had-scale{font-size:39px}
+.had-legend{justify-content:center;flex-wrap:wrap;gap:8px 16px;font-size:.79rem;color:#344c72}
+.had-legend span{display:flex;align-items:center;gap:5px}
+.had-legend span:before{content:"";width:12px;height:12px;border-radius:3px;background:#223a61}
+.had-legend span:nth-child(2):before{background:#75a4ff}
+.had-legend span:nth-child(3):before{background:none;border:1.5px dashed #ca641f}
+.had-side h3{font-size:clamp(1.16rem,1.8vw,1.48rem);font-weight:640;line-height:1.35;margin:0 0 6px}
+.had-title{font-weight:550;font-size:.92rem;margin:22px 0 8px}
+.had-title output{font-size:1.22rem;font-weight:650;font-variant-numeric:tabular-nums;color:#173d8f}
+.had-slider{width:100%;margin:0 0 10px;accent-color:#184fbd;cursor:ew-resize}
+.had-presets button{min-width:56px;font-variant-numeric:tabular-nums}
+.had-presets [aria-pressed=true]{border-color:#1d57b9;color:#154696;background:#eaf1ff}
+.had-strip{background:#e2eaf5;border-radius:3px;overflow:hidden;height:9px}
+.had-strip i{display:block;height:100%;background:#215bc1}
+.had-end{margin-top:4px;font-size:.76rem;font-variant-numeric:tabular-nums}
+.had-actions{margin-top:12px;gap:15px}
+.had-message{font-size:.9rem;color:#1c4da9;font-weight:580}
+[data-full=false] .had-message{color:#a4460c}
+.had-side details{margin-top:22px;padding-top:16px;border-top:1px solid #dbe2ef}
+.had-side summary{width:fit-content;cursor:pointer}
+.had-side details p{margin:8px 0 0;line-height:1.65}
+.had-side .had-kitchen{font-size:.85rem;align-self:start;margin-top:12px}
+@media(max-width:760px){
+.had-panel{grid-template-columns:1fr}
+.had-side{border-left:none;border-top:1px solid var(--line,#dae1ed)}
+.had-head,.had-tabs button{font-size:.78rem}
+.had-title{margin-top:14px}
+.had-main{gap:7px}
+.had-legend{font-size:.73rem;gap:6px 10px}
+}
+/* SVG coordinates are in mm. Keep the labels legible in the shared type scale. */
+.had-main .had-label{--type:580 48px/1 var(--reading-font)}
+.had-main .had-angle{--type:630 73px/1 var(--reading-font)}
+.had-main .had-scale{--type:500 40px/1 var(--reading-font)}
+.had-main .had-head span:first-child,.had-panel .had-title,.had-panel .had-message,.had-panel .had-title output{--type:var(--type-body)}
+@media(max-width:760px){.had-main .had-label{--type:600 53px/1 var(--reading-font)}.had-main .had-scale{--type:500 48px/1 var(--reading-font)}}

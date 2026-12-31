@@ -1,0 +1,25 @@
+.pair-toolbar:has(.layer-source){flex-wrap:wrap}
+@media (max-width:1050px){
+  .pair-toolbar:has(.layer-source) .pair-set{order:1;flex:1 0 100%}
+  .pair-toolbar:has(.layer-source) .pair-set button{flex:1}
+}
+@media (max-width:750px){
+  .pair-toolbar:has(.layer-source) .pair-mode{order:2}
+  .pair-toolbar .layer-source{width:100%}
+  .pair-toolbar .layer-source button{flex:1;justify-content:center}
+}
+@media (max-width:520px){
+  .onepage #home .paper .pair-exhibit .layer-source>button{padding-inline:4px;--type:var(--type-detail)}
+  .onepage #home .paper .pair-exhibit .pair-photo span,
+  .onepage #home .paper .pair-exhibit .pair-badges span{--type:var(--type-detail);padding:4px 6px}
+}
+@media (min-width:901px){
+  .pair-exhibit:has(.layer-source) .pair-stage.is-slide{
+    grid-template-columns:minmax(0,1fr);max-width:clamp(750px,90vh,1024px);margin-inline:auto
+  }
+  .pair-exhibit .pair-instructions{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0
+  }
+  .pair-exhibit .pair-instructions :is(.pair-ctls,#sweep){margin:0}
+  .pair-exhibit .pair-ctls{padding:0;border:0}
+}

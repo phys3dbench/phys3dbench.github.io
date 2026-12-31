@@ -1,0 +1,39 @@
+#playground .ha-access-panel[hidden],#playground .reach[hidden]{display:none!important}
+.ha-access-switch{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.ha-access-switch button,.ha-actions button{min-height:34px;padding:6px 12px;background:#fff;color:#1a365f;border:1px solid #cfdaeb;border-radius:7px;font:inherit;font-size:.82rem;font-weight:550;white-space:nowrap}
+.ha-access-switch [aria-pressed=true],.ha-actions button.ha-start{background:#142b50;color:#fff;border-color:#142b50}
+.ha-access-switch button:hover,.ha-actions button:hover{border-color:#2158bd}
+.ha-access-panel{display:grid;grid-template-columns:1.08fr 1fr;border:1px solid var(--line,#dae1ed);border-radius:10px;overflow:hidden;background:white}
+.ha-floor,.ha-about{min-width:0;padding:clamp(12px,2vw,26px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.ha-floor{background:#f9fbfe;align-items:center}
+.ha-map{width:min(100%,420px);position:relative}
+.ha-label{position:absolute;transform:translate(-50%,-50%);font-size:.81rem;color:#fff;pointer-events:none;text-align:center;font-weight:580}
+.ha-label.ha-entry{transform:translate(9px,-50%);color:#12396d;font-size:.75rem}
+.ha-floor canvas{width:100%;display:block;cursor:crosshair}
+.ha-floor canvas:focus-visible{outline:3px solid #2160db;outline-offset:2px}
+.ha-key{display:flex;justify-content:center;gap:8px 16px;flex-wrap:wrap;color:#374d6b;font-size:.79rem}
+.ha-key span{display:flex;align-items:center;gap:6px}
+.ha-key span:before{content:"";height:11px;width:11px;border-radius:2px;background:#c8e1ff}
+.ha-key .ha-closed:before{background:#ffe3b7}
+.ha-key .ha-obstacles:before{background:#7c8fab}
+.ha-key .ha-agent:before{background:transparent;box-sizing:border-box;border-radius:50%;border:2px solid #124fc3}
+.ha-about{border-left:1px solid var(--line,#dae1ed)}
+.ha-about h3{font-size:clamp(1.2rem,2vw,1.6rem);font-weight:650;line-height:1.2;margin:-6px 0 0}
+.ha-about img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:6px}
+.ha-meta,.ha-about details{font-size:.84rem;color:#49617f}
+.ha-meta{color:#1a4eae;font-weight:600}
+.ha-about summary{cursor:pointer;width:fit-content}
+.ha-about details p{margin:9px 0 0;line-height:1.65}
+.ha-reads,.ha-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ha-reads strong{font-size:.98rem;font-weight:580}
+.ha-reads output{font-size:1.3rem;font-weight:650;color:#1447a8;font-variant-numeric:tabular-nums}
+.ha-actions input{min-width:0;flex:1;accent-color:#1f58c5}
+.ha-actions button:disabled{opacity:.5;cursor:default}
+@media(max-width:760px){
+.ha-access-panel{grid-template-columns:1fr}
+.ha-about{border-left:none;border-top:1px solid var(--line,#dae1ed);gap:12px}
+.ha-floor{gap:12px}.ha-key{font-size:.72rem;gap:5px 8px}.ha-label{font-size:.73rem}.ha-key span{gap:4px}
+.ha-access-switch button{font-size:.78rem;padding:6px 8px}.ha-actions{gap:8px}
+}
+/* Fit the English two-word label inside the actual projected tabletop. */
+.ha-map .ha-label:not(.ha-entry){max-width:18%;line-height:1.15!important}

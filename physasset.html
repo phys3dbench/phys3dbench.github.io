@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN" class="onepage" data-project="physasset">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhysAsset · 三维资产、关节回放与逐件动作结果</title>
+<meta name="description" content="三维资产、关节回放与逐件动作结果">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="research/logo.svg">
+<link rel="stylesheet" href="research/site.css?v=lab-1">
+<link rel="stylesheet" href="research/continuous.css?v=lab-1">
+<link rel="stylesheet" href="research/projects.css?v=methods-1">
+<link rel="stylesheet" href="research/methods/methods.css?v=1">
+</head>
+<body>
+<div id="app">
+ <header class="topbar"><div class="wrap bar">
+  <nav class="top-links"></nav>
+  <div class="tools"><button id="lang" type="button">English</button></div>
+ </div></header>
+ <main id="home" aria-labelledby="project-title">
+  <div class="paper">
+   <section class="section wrap" id="method" aria-labelledby="project-title">
+    <div class="section-head">
+     <div class="project-heading"><h1 id="project-title">PhysAsset</h1>
+      <p>从照片和用途出发，定位部件的功能问题，局部修订后复测整件资产。</p>
+     </div>
+     <button class="method-enlarge" type="button" aria-haspopup="dialog">放大方法图</button>
+    </div>
+    <figure class="method-figure">
+     <div class="method-poster">
+      <img width="1600" height="501" alt="PhysAsset 方法图" fetchpriority="high"
+       src="research/methods/physasset-1600.webp?v=b689d23a"
+       srcset="research/methods/physasset-1600.webp?v=b689d23a 1600w, research/methods/physasset-3200.webp?v=b689d23a 3200w"
+       sizes="(min-width: 1591px) 1400px, (max-width: 660px) 94vw, 88vw">
+     </div>
+     <figcaption>
+      <div class="method-steps" role="group"></div>
+      <p class="method-caption"></p>
+     </figcaption>
+    </figure>
+   </section>
+   <section class="section wrap" id="models">
+    <div class="section-head"><h2>三维模型</h2></div>
+    <div id="exhibit"></div>
+   </section>
+   <section class="section wrap" id="actions">
+    <div class="section-head"><h2></h2></div>
+    <div class="project-collection"></div>
+   </section>
+  </div>
+ </main>
+ <div id="partners" class="institutions" role="group" aria-label="机构">
+  <img class="institution-cityu" width="262" height="147" src="assets/cityu.svg" loading="lazy" alt="香港城市大学">
+  <img class="institution-pv" width="584" height="156" src="assets/physverse-logo.png" loading="lazy" alt="曜境科技 PhysVerse">
+  <img class="institution-sdu" width="1030" height="257" src="assets/sdu-leju-lab.png" loading="lazy" alt="山东大学－乐聚具身交互智能联合实验室">
+ </div></div>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="announcement" role="status" aria-live="polite"></div>
+<script src="research/methods/methods.js?v=6925dd5"></script>
+<script src="research/projects.js?v=lab-1"></script>
+<script src="research/site.js?v=lab-1"></script>
+</body></html>

@@ -1,0 +1,97 @@
+/* The overview is the original paper plate. The detail reader reuses it. */
+.onepage[data-project] #method {padding-bottom:32px}
+.onepage[data-project] #home .paper #method .section-head {align-items:center;gap:12px 20px;margin-bottom:25px}
+.method-enlarge,.method-reader button {
+  background:white;border:1px solid var(--line);border-radius:var(--control-radius);
+  min-height:38px;min-width:38px;padding:0 10px;color:var(--navy);
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+}
+.method-enlarge {--type:var(--type-body);padding:0 14px}
+.method-figure {margin:0;padding:0}
+.method-poster {cursor:zoom-in}
+.method-poster img {width:100%;height:auto;display:block}
+.method-figure figcaption {margin-top:16px}
+.method-steps {
+  display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);
+  border-block:1px solid var(--line);padding-block:9px;
+}
+.method-steps button {
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  position:relative;background:none;color:var(--navy);padding:8px;
+  line-height:1.35;border:0;border-radius:6px;--type:var(--type-body);
+}
+.method-steps button:not(:first-child)::before {
+  content:"";height:20px;width:1px;background:var(--line);position:absolute;left:0;
+}
+.method-steps button span {color:var(--accent);--type:var(--type-detail);font-variant-numeric:tabular-nums}
+.method-steps button svg {flex:none;color:var(--muted);width:14px}
+.method-steps button:is(:hover,:focus-visible),.method-enlarge:is(:hover,:focus-visible),
+.method-reader button:enabled:is(:hover,:focus-visible) {color:var(--accent);background:var(--pale)}
+.method-figure .method-caption {
+  --type:var(--type-body);color:var(--muted);text-wrap:pretty;margin:17px 0 0;
+}
+.onepage[data-project] #home .paper>:is(#scenes,#models) {padding-block:36px}
+.onepage[data-project] #home .paper>:is(#scenes,#models) :is(.viewerbox,.psh,.home-viewer) {background:white}
+.onepage[data-project] #home .paper .scene-tabs {background:#e0e9f6}
+html:has(.method-reader[open]) {overflow:hidden}
+dialog.method-reader {
+  width:min(96vw,1750px);height:min(93dvh,1100px,max(490px,calc(94vw * var(--panel-ratio,1) + 210px)));max-height:96dvh;
+  overflow:hidden;--type:var(--type-body);color:var(--ink);margin:auto;
+}
+.method-reader[open] {display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.method-reader::backdrop {background:rgba(10,25,48,.68)}
+.method-reader>header {padding:14px 20px;gap:12px}
+.method-reader>header h2 {--type:var(--type-body);margin:0}
+.method-reader .reader-controls {display:flex;align-items:center;gap:6px}
+.method-reader button {flex:none;--type:var(--type-body)}
+.method-reader button:disabled {opacity:.45}
+.method-reader button[hidden] {display:none}
+.reader-scroll {display:flex;min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;background:#fff}
+.reader-panel {position:relative;overflow:hidden;flex:none;margin:auto;user-select:none}
+.reader-panel img {position:absolute;max-width:none;max-height:none;display:block;pointer-events:none}
+.reader-scroll.can-pan {cursor:grab}
+.reader-scroll.can-pan:active {cursor:grabbing}
+.reader-foot {
+  padding:14px 20px;display:flex;align-items:center;gap:20px;justify-content:space-between;
+  background:var(--bg);border-top:1px solid var(--line);
+}
+.reader-foot p {color:var(--navy);margin:0;max-width:74ch;text-wrap:pretty}
+@media(max-width:1100px){
+  .onepage[data-project] #app .topbar .top-links {gap:12px}
+  .onepage[data-project] #app .topbar .top-links:lang(en) {--type:var(--type-detail)}
+  .onepage[data-project] #app .topbar .project-results {margin-right:0}
+  .method-steps button {gap:5px;padding-inline:5px}
+  .method-steps button:lang(en) {--type:var(--type-detail)}
+}
+@media(max-width:920px){
+  .method-steps button {--type:var(--type-detail)}
+}
+@media(max-width:700px){
+  .onepage[data-project] #home .paper #method .section-head {display:grid;grid-template-columns:1fr auto;gap:8px;margin-bottom:16px}
+  .onepage[data-project] #method .project-heading {display:contents}
+  .onepage[data-project] #method .project-heading p {grid-row:2;grid-column:1/-1;margin:0}
+  .method-enlarge {--type:var(--type-detail);padding:0 8px;gap:5px}
+  .method-figure .method-caption {--type:var(--type-detail);margin-top:12px}
+  .method-steps {grid-auto-flow:row;grid-template-columns:1fr 1fr;padding-block:6px;gap:0 12px}
+  .method-steps button {justify-content:flex-start;min-height:40px;padding-inline:2px}
+  .method-steps button::before {display:none}
+  .method-steps button svg {margin-left:auto}
+  .method-steps button:last-child:nth-child(odd) {grid-column:1/-1}
+  .method-figure figcaption {margin-top:11px}
+  .onepage[data-project] #home .paper>:is(#scenes,#models) {padding-block:26px}
+  .onepage[data-project] #home .paper>#method {padding-bottom:24px}
+  .method-reader>header {flex-wrap:wrap;padding:10px;gap:8px}
+  .method-reader>header h2,.method-reader button,.reader-foot p {--type:var(--type-detail)}
+  .method-reader .reader-controls {gap:4px;margin-left:auto}
+  .method-reader button {min-width:34px;padding-inline:7px}
+  .reader-foot {gap:8px;padding:12px 9px}
+  .reader-foot p {overflow:auto;max-height:27dvh}
+  dialog.method-reader {
+    width:97vw;max-width:97vw;max-height:96dvh;
+    height:min(96dvh,max(360px,calc(94vw * var(--panel-ratio,1) + 236px)));
+  }
+  .onepage[data-project] #home .paper #method .section-head .method-enlarge {grid-column:2;grid-row:1;justify-self:end}
+  .onepage[data-project] #home .paper #method .section-head h1 {grid-column:1;grid-row:1;text-align:left;justify-self:start}
+  .method-steps button:lang(en){text-align:left}
+  .method-steps button:lang(en) svg {display:none}
+}

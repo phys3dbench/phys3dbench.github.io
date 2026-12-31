@@ -1,0 +1,57 @@
+.home-tours {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(218px,24%);
+  gap:16px;
+  align-items:start;
+}
+.home-tour-frame {
+  position:relative;
+  overflow:hidden;
+  border-radius:var(--radius);
+  background:var(--ink);
+}
+.home-tour-frame video {
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+}
+.home-tour-rooms {
+  display:grid;
+  gap:6px;
+  align-self:stretch;
+  grid-auto-rows:1fr;
+}
+.home-tour-rooms button {
+  display:grid;
+  grid-template-columns:46% 1fr;
+  gap:12px;
+  align-items:center;
+  text-align:left;
+  padding:5px;
+  color:var(--ink);
+  border:1px solid transparent;
+  border-radius:var(--radius);
+  background:transparent;
+  cursor:pointer;
+}
+.home-tour-rooms img {
+  width:100%;
+  aspect-ratio:16/9;
+  border-radius:var(--control-radius);
+}
+.home-tour-rooms button:hover {background:var(--rail)}
+.home-tour-rooms button[aria-pressed=true] {
+  color:var(--accent);
+  background:var(--pale);
+  border-color:var(--accent-line);
+}
+@media(max-width:1000px) {
+  .home-tours {grid-template-columns:1fr;gap:10px}
+  .home-tour-rooms {grid-template-columns:repeat(5,minmax(0,1fr))}
+  .home-tour-rooms button {grid-template-columns:1fr;text-align:center;gap:6px}
+}
+@media(max-width:600px) {
+  .home-tour-rooms {display:flex;flex-wrap:wrap;gap:2px}
+  .home-tour-rooms img {display:none}
+  .home-tour-rooms button {display:block;flex:1 0 auto;min-height:42px;padding:3px 5px}
+}
