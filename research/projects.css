@@ -98,32 +98,6 @@
   .onepage #app .bar .project-nav {gap:6px}
 }
 
-/* Authorship uses the existing title, body and detail type styles. */
-.onepage #app .paper-authors {
-  border-top:1px solid var(--line);padding:28px 0 22px;scroll-margin-top:90px;
-}
-.onepage #app .paper-authors-heading {
-  display:flex;align-items:baseline;justify-content:space-between;gap:20px;
-}
-.onepage #app .paper-authors-heading h2 {margin:0;--type:var(--type-title);color:var(--ink)}
-.onepage #app .paper-authors-heading a {--type:var(--type-detail);color:var(--accent)}
-.onepage #app .paper-author-list,.onepage #app .paper-affiliations {
-  display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:14px 0 0;gap:8px 20px;
-}
-.onepage #app .paper-author-list {--type:var(--type-body);color:var(--ink)}
-.onepage #app .paper-affiliations {--type:var(--type-detail);color:var(--muted);gap:6px 18px}
-.onepage #app .paper-author-list li,.onepage #app .paper-affiliations li {
-  display:inline-flex;align-items:baseline;gap:3px;max-width:100%;
-}
-.onepage #app .paper-author-list sup,.onepage #app .paper-affiliations sup {
-  --type:var(--type-detail);position:relative;top:-.35em;line-height:1;
-}
-@media(max-width:600px){
-  .onepage #app .paper-authors {padding:22px 0 18px}
-  .onepage #app .paper-author-list {gap:8px 15px}
-  .onepage #app .paper-affiliations {gap:7px 14px}
-}
-
 /* Additional affiliations share a centered second row below the original marks. */
 .onepage #app .institution-additions {
   grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
@@ -140,18 +114,12 @@
 .onepage #app .institution-tsingtec img {
   width:192px;max-width:100%;height:auto;object-fit:contain;
 }
-.onepage #app .institution-tsinghua {gap:12px}
 .onepage #app .institution-tsinghua img {
   width:72px;height:72px;object-fit:contain;flex:none;
-}
-.onepage #app .institution-tsinghua span {
-  --type:var(--type-body);color:var(--ink);text-wrap:balance;
 }
 @media(max-width:600px){
   .onepage #app .institution-additions {gap:22px;margin-top:8px}
   .onepage #app .institution-mark {height:66px}
   .onepage #app .institution-tsingtec {padding:14px 16px}
-  .onepage #app .institution-tsinghua {gap:8px}
   .onepage #app .institution-tsinghua img {width:56px;height:56px}
-  .onepage #app .institution-tsinghua span {--type:var(--type-detail)}
 }
