@@ -86,6 +86,7 @@ window.createProjectPages = function ({project, lang, text, icon}) {
   }
   mountHeader();
   window.mountPaperAuthors?.(text);
+  window.mountPaperInstitutionMarks?.(text);
   function methodPage({intro,title,sections,board,link}){
     const name=documents[project][1];
     document.title=name+' · '+title;

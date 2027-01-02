@@ -127,3 +127,33 @@ window.mountPaperAuthors = function (text) {
   section.append(header, names, institutions);
   partners.before(section);
 };
+
+// Original institution marks; the existing first row stays unchanged.
+window.mountPaperInstitutionMarks = function (text) {
+  const partners = document.getElementById('partners');
+  if (!partners) return;
+  partners.querySelector('.institution-additions')?.remove();
+  const row = document.createElement('div');
+  row.className = 'institution-additions';
+  const tsingtec = document.createElement('div');
+  tsingtec.className = 'institution-mark institution-tsingtec';
+  const companyLogo = document.createElement('img');
+  Object.assign(companyLogo, {
+    src: 'assets/logos/tsingtec.svg', width: 192, height: 40,
+    loading: 'lazy', alt: 'tsingtec'
+  });
+  tsingtec.append(companyLogo);
+  const tsinghua = document.createElement('div');
+  tsinghua.className = 'institution-mark institution-tsinghua';
+  const universityLogo = document.createElement('img');
+  Object.assign(universityLogo, {
+    src: 'assets/logos/tsinghua.svg', width: 284, height: 284,
+    loading: 'lazy', alt: text('清华大学校徽', 'Tsinghua University seal')
+  });
+  const name = document.createElement('span');
+  name.lang = 'en';
+  name.textContent = 'Tsinghua University';
+  tsinghua.append(universityLogo, name);
+  row.append(tsingtec, tsinghua);
+  partners.append(row);
+};

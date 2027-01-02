@@ -1,0 +1,15 @@
+{
+  "tsingtec": {
+    "url": "https://www.tsingtec.com/images/tsingtec-logo.svg",
+    "source_page": "https://www.tsingtec.com/",
+    "retrieval": "Official image URL linked in homepage header and Organization JSON-LD",
+    "sha256": "2fab96654d19ee1249457566ef65ec36978a36819a56d04ccdb080e7aa941ccf"
+  },
+  "tsinghua": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tsinghua_University_Logo.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tsinghua_University_Logo.svg",
+    "original_source": "http://info.tsinghua.edu.cn/xxxczl/xbhs.htm",
+    "note": "Tsinghua University seal, Wikimedia copy attributed to Tsinghua University. Official VI image download redirects to university login.",
+    "sha256": "7858ebf313764411c217dd8db7769180c5fd69e53aa374510a109eb4c0f22715"
+  }
+}

@@ -123,3 +123,35 @@
   .onepage #app .paper-author-list {gap:8px 15px}
   .onepage #app .paper-affiliations {gap:7px 14px}
 }
+
+/* Additional affiliations share a centered second row below the original marks. */
+.onepage #app .institution-additions {
+  grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:center;justify-items:center;width:min(100%,600px);
+  gap:clamp(24px,5vw,60px);margin-top:12px;
+}
+.onepage #app .institution-mark {
+  display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+  min-width:0;width:100%;max-width:270px;height:76px;
+}
+.onepage #app .institution-tsingtec {
+  width:240px;max-width:100%;padding:16px 24px;border-radius:8px;background:#17202f;
+}
+.onepage #app .institution-tsingtec img {
+  width:192px;max-width:100%;height:auto;object-fit:contain;
+}
+.onepage #app .institution-tsinghua {gap:12px}
+.onepage #app .institution-tsinghua img {
+  width:72px;height:72px;object-fit:contain;flex:none;
+}
+.onepage #app .institution-tsinghua span {
+  --type:var(--type-body);color:var(--ink);text-wrap:balance;
+}
+@media(max-width:600px){
+  .onepage #app .institution-additions {gap:22px;margin-top:8px}
+  .onepage #app .institution-mark {height:66px}
+  .onepage #app .institution-tsingtec {padding:14px 16px}
+  .onepage #app .institution-tsinghua {gap:8px}
+  .onepage #app .institution-tsinghua img {width:56px;height:56px}
+  .onepage #app .institution-tsinghua span {--type:var(--type-detail)}
+}
